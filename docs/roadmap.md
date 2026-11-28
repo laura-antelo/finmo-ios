@@ -146,7 +146,12 @@ La gestión de múltiples cuentas financieras podrá valorarse posteriormente, s
 
 ## 4. Desarrollo y publicación
 
-El proyecto seguirá un flujo de trabajo basado en GitFlow.
+Finmo se desarrollará mediante dos repositorios independientes:
+
+- `finmo-ios`: aplicación iOS.
+- `finmo-design-system`: sistema de diseño y componentes visuales reutilizables.
+
+Ambos repositorios seguirán un flujo de trabajo basado en GitFlow.
 
 - `main`: código estable.
 - `develop`: integración del desarrollo.
@@ -160,9 +165,21 @@ Las funcionalidades se desarrollarán mediante ramas temporales y se integrarán
 
 Una vez completados y verificados los objetivos de una versión, los cambios se integrarán en `main` y se creará la etiqueta de versión correspondiente.
 
+### Versionado del Design System
+
+El Design System seguirá una estrategia de versionado semántico independiente de la aplicación.
+
+Sus componentes se desarrollarán progresivamente conforme sean necesarios para implementar las funcionalidades de Finmo.
+
+Las nuevas versiones del Design System se publicarán y posteriormente se incorporarán a la aplicación mediante Swift Package Manager.
+
+Las versiones del Design System no tendrán que coincidir con las versiones de la aplicación.
+
 ## 5. Seguimiento en GitHub
 
-Cada versión prevista tendrá su propio Milestone.
+La planificación y el seguimiento de Finmo se centralizarán en un único GitHub Project compartido por los repositorios `finmo-ios` y `finmo-design-system`.
+
+Las Issues se crearán en el repositorio responsable de cada tarea.
 
 Las funcionalidades se descompondrán en Issues que podrán incluir:
 
@@ -171,14 +188,21 @@ Las funcionalidades se descompondrán en Issues que podrán incluir:
 - Criterios de aceptación.
 - Prioridad.
 - Versión objetivo.
+- Dependencias con otras Issues.
 
-El seguimiento se realizará mediante GitHub Projects, utilizando los estados:
+Cuando una funcionalidad requiera cambios en ambos repositorios, se crearán Issues independientes y se establecerán referencias entre ellas.
+
+Cada repositorio dispondrá de sus propios Milestones, asociados a sus respectivas versiones.
+
+El GitHub Project permitirá consultar conjuntamente las tareas de ambos repositorios y utilizará los siguientes estados:
 
 - Todo.
 - In Progress.
 - In Review.
 - Blocked.
 - Done.
+
+Se podrán utilizar vistas y campos compartidos para agrupar tareas por repositorio, prioridad, estado o versión objetivo de la aplicación.
 
 ## 6. Evolución del roadmap
 
@@ -193,3 +217,4 @@ Los cambios deberán mantener el objetivo principal de Finmo: ofrecer una experi
 - [Visión del producto](product-vision.md)
 - [Requisitos funcionales](functional-requirements.md)
 - [Navegación y estructura](navigation.md)
+- [Arquitectura técnica](architecture.md)

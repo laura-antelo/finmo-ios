@@ -15,6 +15,31 @@ Su objetivo es ofrecer una experiencia sencilla, visual y personalizable, sin co
 - Objetivos de ahorro y planificación financiera.
 - Personalización de categorías y preferencias.
 
+## Tecnologías
+
+- Swift.
+- SwiftUI.
+- MVVM.
+- Observation.
+- Core Data.
+- Swift Package Manager.
+- XCTest.
+- SwiftLint.
+- GitHub Actions.
+
+## Organización del proyecto
+
+Finmo se organiza en dos repositorios independientes:
+
+| Repositorio | Responsabilidad |
+|---|---|
+| `finmo-ios` | Aplicación iOS, lógica de negocio, navegación y persistencia. |
+| `finmo-design-system` | Sistema de diseño, estilos, recursos y componentes visuales reutilizables. |
+
+La aplicación consumirá el Design System como una dependencia mediante Swift Package Manager.
+
+Ambos repositorios compartirán un único GitHub Project para centralizar la planificación y el seguimiento del desarrollo.
+
 ## Desarrollo
 
 El proyecto se desarrolla de forma incremental, comenzando por una primera versión centrada en el registro de movimientos y la consulta del balance.
@@ -25,6 +50,11 @@ El proyecto se desarrolla de forma incremental, comenzando por una primera versi
 
 ## Documentación
 
-La documentación funcional y técnica se encuentra en el directorio [`docs/`](docs/).
+- [Visión del producto](docs/product-vision.md)
+- [Requisitos funcionales](docs/functional-requirements.md)
+- [Navegación y estructura](docs/navigation.md)
+- [Roadmap](docs/roadmap.md)
+- [Arquitectura técnica](docs/architecture.md)
+- [Configuración del proyecto](docs/SETUP.md)
 
-Las convenciones de desarrollo y contribución están disponibles en [`CONTRIBUTING.md`](CONTRIBUTING.md).
+Las convenciones de desarrollo y contribución están disponibles en [CONTRIBUTING.md](CONTRIBUTING.md).
